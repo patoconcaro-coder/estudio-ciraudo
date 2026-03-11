@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Ciraudo | Abogados</title>
+    <meta name="description" content="Asesoramiento jurídico profesional y defensa legal con compromiso y excelencia. Estudio de abogados en Argentina.">
+    <meta name="keywords" content="estudio jurídico, abogados, asesoramiento legal, litigios, Argentina, derecho civil, derecho penal, derecho corporativo">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        law: {
+                            blue: '#0a192f',
+                            dark: '#020c1b',
+                            gold: '#c5a059',
+                            goldLight: '#e2c58b',
+                            gray: '#f3f4f6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased selection:bg-law-gold selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
+            <a href="#" class="font-serif text-2xl tracking-wider text-white font-semibold flex items-center gap-2 logo-text">
+                <i data-lucide="scale" class="w-6 h-6 text-law-gold"></i>
+                CIRAUDO
+            </a>
+            
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-white/90 nav-links">
+                <a href="#inicio" class="hover:text-law-gold transition-colors">Inicio</a>
+                <a href="#estudio" class="hover:text-law-gold transition-colors">El Estudio</a>
+                <a href="#practica" class="hover:text-law-gold transition-colors">Áreas de Práctica</a>
+                <a href="#contacto" class="hover:text-law-gold transition-colors">Contacto</a>
+            </div>
+
+            <button class="md:hidden text-white nav-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 bg-law-dark">
+            <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80" alt="Law background" class="w-full h-full object-cover opacity-30 mix-blend-luminosity">
+            <div class="absolute inset-0 bg-gradient-to-b from-law-dark/80 via-law-dark/60 to-law-dark/90"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 w-full z-10 hero-content">
+            <p class="text-law-gold font-medium tracking-[0.2em] uppercase mb-4 text-sm md:text-base">Estudio de Abogados</p>
+            <h1 class="font-serif text-5xl md:text-7xl text-white mb-6 leading-tight">ESTUDIO<br><span class="text-white/90">CIRAUDO</span></h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mb-10 font-light leading-relaxed">
+                Asesoramiento jurídico profesional y defensa legal con compromiso y excelencia.
+            </p>
+            <a href="#contacto" class="inline-flex items-center px-8 py-4 bg-law-gold text-white text-sm font-medium tracking-wide uppercase hover:bg-law-goldLight transition-all duration-300 rounded-sm group">
+                Contactar
+                <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="estudio" class="py-24 bg-white reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl text-law-blue mb-6">Nuestra Firma</h2>
+                    <div class="w-12 h-0.5 bg-law-gold mb-8"></div>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light text-lg">
+                        ESTUDIO CIRAUDO es un estudio jurídico comprometido con brindar asesoramiento legal integral con altos estándares de profesionalismo, ética y dedicación.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed font-light text-lg">
+                        Nuestro objetivo es ofrecer soluciones jurídicas eficientes y estratégicas, priorizando siempre los intereses de nuestros clientes, tanto en la prevención de conflictos como en su resolución.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80" alt="Law firm" class="w-full h-[500px] object-cover rounded-sm shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 w-48 h-48 bg-law-gray -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section -->
+    <section id="practica" class="py-24 bg-law-gray reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl text-law-blue mb-4">Áreas de Práctica</h2>
+                <div class="w-12 h-0.5 bg-law-gold mx-auto mb-6"></div>
+                <p class="text-gray-500 font-light max-w-2xl mx-auto">Experiencia especializada en diversas ramas del derecho para brindar la mejor representación legal.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Area 1 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="home" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Derecho Civil</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Asesoramiento integral en contratos, familia, sucesiones y daños, garantizando la protección de sus derechos patrimoniales y personales.</p>
+                </div>
+                <!-- Area 2 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="briefcase" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Derecho Comercial</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Soluciones ágiles para empresas, redacción de contratos comerciales, constitución de sociedades y gestión de conflictos corporativos.</p>
+                </div>
+                <!-- Area 3 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="users" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Derecho Laboral</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Defensa y asesoramiento en relaciones de trabajo, despidos, accidentes laborales y negociaciones colectivas e individuales.</p>
+                </div>
+                <!-- Area 4 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="landmark" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Derecho Administrativo</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Representación en procedimientos ante organismos estatales, licitaciones públicas, recursos y demandas contencioso-administrativas.</p>
+                </div>
+                <!-- Area 5 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="building-2" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Asesoramiento Empresarial</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Consultoría preventiva y estratégica (Compliance) para garantizar la seguridad legal en las operaciones de su empresa.</p>
+                </div>
+                <!-- Area 6 -->
+                <div class="bg-white p-8 hover:shadow-lg transition-shadow duration-300 border-t-2 border-transparent hover:border-law-gold group">
+                    <i data-lucide="scale-3d" class="w-8 h-8 text-law-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-serif text-xl text-law-blue mb-3">Litigios y Resolución</h3>
+                    <p class="text-gray-500 font-light text-sm leading-relaxed">Patrocinio letrado en juicios complejos, arbitrajes, mediaciones y negociaciones extrajudiciales enfocadas en el cliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-24 bg-white reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="font-serif text-4xl text-law-blue mb-6">Contacto</h2>
+                    <div class="w-12 h-0.5 bg-law-gold mb-10"></div>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-law-gray flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-law-gold"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-law-blue mb-1">Dirección</h4>
+                                <p class="text-gray-500 font-light">Paraguay 1492<br>Ciudad Autónoma de Buenos Aires, Argentina</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-law-gray flex items-center justify-center shrink-0">
+                                <i data-lucide="phone" class="w-5 h-5 text-law-gold"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-law-blue mb-1">Teléfono</h4>
+                                <p class="text-gray-500 font-light">+54 11 5588 3471</p>
+                                <a href="tel:+541155883471" class="inline-block mt-2 text-sm text-law-gold font-medium hover:text-law-goldLight transition-colors">Llamar ahora →</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-law-gray flex items-center justify-center shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5 text-law-gold"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-law-blue mb-1">Correo Electrónico</h4>
+                                <p class="text-gray-500 font-light">contacto@estudiociraudo.com.ar</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 bg-law-gray p-2 h-64 rounded-sm">
+                        <!-- Map placeholder, using an iframe is better in prod, styling purely for aesthetics -->
+                        <div class="w-full h-full bg-gray-300 relative flex items-center justify-center overflow-hidden">
+                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.1565551949574!2d-58.38883908477038!3d-34.59893398046062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccab5d5022837%3A0xc34a5d841e204c35!2sParaguay%201492%2C%20C1061%20CABA!5e0!3m2!1sen!2sar!4v1654812345678!5m2!1sen!2sar" width="100%" height="100%" style="border:0; filter: grayscale(1) contrast(1.2);" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-law-blue p-10 rounded-sm shadow-xl">
+                    <h3 class="font-serif text-2xl text-white mb-6">Envíenos su consulta</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-white/80 mb-2">Nombre Completo</label>
+                            <input type="text" id="name" class="w-full bg-white/5 border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-law-gold transition-colors font-light" placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-white/80 mb-2">Correo Electrónico</label>
+                            <input type="email" id="email" class="w-full bg-white/5 border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-law-gold transition-colors font-light" placeholder="juan@ejemplo.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-white/80 mb-2">Mensaje</label>
+                            <textarea id="message" rows="4" class="w-full bg-white/5 border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-law-gold transition-colors font-light resize-none" placeholder="Describa brevemente su situación..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-law-gold text-white font-medium tracking-wide uppercase py-4 rounded-sm hover:bg-law-goldLight transition-colors mt-4">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-law-dark pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="text-center md:text-left">
+                    <a href="#" class="font-serif text-2xl tracking-wider text-white font-semibold inline-flex items-center gap-2 mb-2">
+                        <i data-lucide="scale" class="w-6 h-6 text-law-gold"></i>
+                        ESTUDIO CIRAUDO
+                    </a>
+                    <p class="text-gray-400 font-light text-sm">Paraguay 1492, CABA<br>Tel. 11 5588 3471</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:text-law-gold hover:bg-white/10 transition-all">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:text-law-gold hover:bg-white/10 transition-all">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:text-law-gold hover:bg-white/10 transition-all">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm font-light text-center md:text-left">
+                    © ESTUDIO CIRAUDO – Todos los derechos reservados.
+                </p>
+                <div class="flex gap-4 text-sm text-gray-500 font-light">
+                    <a href="#" class="hover:text-law-gold transition-colors">Política de Privacidad</a>
+                    <a href="#" class="hover:text-law-gold transition-colors">Términos Legales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
